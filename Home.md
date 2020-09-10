@@ -4,7 +4,7 @@ Natashkola is the code name for the website of an online language school.
 
 ## Installation
 
-[link]<https://github.com/maujart/natashkola/wiki/Installation>
+[link](https://github.com/maujart/natashkola/wiki/Installation)
 
 ## Continuous integration
 ## Continuous delivery
