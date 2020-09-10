@@ -1,19 +1,19 @@
 # Linux 
 
 Clone git repo: 
-> git clone https://github.com/maujart/natashkola.git
+`git clone https://github.com/maujart/natashkola.git`
 
 Get develop branch: 
-> git checkout develop
+`git checkout develop`
 
 Make sure to be up to date: 
-> git pull
+`git pull`
 
 Install module-packages 
-> npm install
+`npm install`
 
 Build and run the app 
-> npm build start
+`npm build start`
 
 # Windows 
 
