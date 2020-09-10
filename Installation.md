@@ -8,15 +8,15 @@
 
 `git checkout develop`
 
-Make sure to be up to date:
+3. Make sure to be up to date:
 
 `git pull`
 
-Install module-packages 
+4. Install module-packages 
 
 `npm install`
 
-Build and run the app 
+5. Build and run the app 
 
 `npm build start`
 
