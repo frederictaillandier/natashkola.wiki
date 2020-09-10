@@ -2,11 +2,11 @@
 
 Natashkola is the code name for the website of an online language school.
 
-##Installation
-##Continuous integration
-##Continuous delivery
-##Stack
-##Ressources
+## Installation
+## Continuous integration
+## Continuous delivery
+## Stack
+## Ressources
 
 Right now it consists of: 
 - a front-end angular app
