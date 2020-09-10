@@ -1,10 +1,10 @@
 # Linux 
 
-Clone git repo: 
+1. Clone git repo: 
 
 `git clone https://github.com/maujart/natashkola.git`
 
-Get develop branch: 
+2. Get develop branch: 
 
 `git checkout develop`
 
