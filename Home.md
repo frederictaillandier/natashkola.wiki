@@ -5,6 +5,7 @@ Natashkola is the code name for the website of an online language school.
 ## Installation
 ## Continuous integration
 ## Continuous delivery
+## Environnements
 ## Stack
 ## Ressources
 
